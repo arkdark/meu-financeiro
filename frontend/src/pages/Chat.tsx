@@ -397,7 +397,7 @@ export default function ChatPage() {
             onClick={() => setSidebarOpen(false)}
             className="flex min-w-0 items-center gap-2.5"
           >
-            <img src="/logo.svg" alt="" className="h-8 w-8 shrink-0 rounded-lg shadow-xs" />
+            <img src="/logo.png" alt="" className="h-8 w-8 shrink-0 object-contain drop-shadow-sm" />
             <div className="min-w-0">
               <div className="truncate text-sm font-semibold leading-tight">Meu Financeiro</div>
               <div className="text-[11px] text-[var(--muted)]">Chat IA</div>
@@ -628,9 +628,9 @@ export default function ChatPage() {
                       >
                         {message.role === 'assistant' && (
                           <img
-                            src="/logo.svg"
+                            src="/logo.png"
                             alt=""
-                            className="mt-0.5 h-7 w-7 shrink-0 rounded-lg shadow-xs"
+                            className="mt-0.5 h-7 w-7 shrink-0 object-contain"
                           />
                         )}
                         {message.role === 'user' ? (
@@ -673,7 +673,7 @@ export default function ChatPage() {
 
                 {sending && (
                   <div className="flex items-start gap-3">
-                    <img src="/logo.svg" alt="" className="mt-0.5 h-7 w-7 shrink-0 rounded-lg shadow-xs" />
+                    <img src="/logo.png" alt="" className="mt-0.5 h-7 w-7 shrink-0 object-contain" />
                     <div className="pt-0.5 text-sm text-[var(--muted)]">
                       <span className="animate-pulse">Pensando...</span>
                     </div>

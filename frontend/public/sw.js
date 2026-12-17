@@ -1,13 +1,15 @@
-const CACHE = 'meu-financeiro-v1'
+const CACHE = 'meu-financeiro-v2'
 
 const APP_SHELL = [
   '/',
   '/index.html',
-  '/favicon-v2.svg',
-  '/logo.svg',
+  '/favicon.ico',
+  '/logo.png',
   '/manifest.webmanifest',
   '/icons/icon-192.png',
   '/icons/icon-512.png',
+  '/icons/icon-maskable-192.png',
+  '/icons/icon-maskable-512.png',
   '/icons/apple-touch-icon.png',
 ]
 

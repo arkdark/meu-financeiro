@@ -60,7 +60,7 @@ export default function AppShell() {
       <header className="glass sticky top-0 z-20 border-b border-[var(--line)]">
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4">
           <NavLink to="/" className="flex min-w-0 items-center gap-3">
-            <img src="/logo.svg" alt="Meu Financeiro" className="h-9 w-9 shrink-0 rounded-xl shadow-xs" />
+            <img src="/logo.png" alt="Meu Financeiro" className="h-9 w-9 shrink-0 object-contain drop-shadow-sm" />
             <div className="min-w-0">
               <div className="truncate font-semibold leading-tight">Meu Financeiro</div>
               <div className="hidden text-[11px] text-[var(--muted)] sm:block">Controle da casa</div>

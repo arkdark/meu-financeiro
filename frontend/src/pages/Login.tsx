@@ -37,7 +37,7 @@ export default function LoginPage() {
 
       <div className="relative w-full max-w-sm">
         <div className="mb-7 text-center">
-          <img src="/logo.svg" alt="Meu Financeiro" className="mx-auto mb-4 h-16 w-16 rounded-2xl shadow-sm" />
+          <img src="/logo.png" alt="Meu Financeiro" className="mx-auto mb-4 h-16 w-16 object-contain drop-shadow-sm" />
           <h1 className="text-2xl font-bold tracking-tight">Meu Financeiro</h1>
           <p className="mt-1.5 text-sm text-[var(--muted)]">Entre para acompanhar as finanças da casa.</p>
         </div>
