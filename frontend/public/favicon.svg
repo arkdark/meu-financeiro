@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Meu Financeiro">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2A9A72"/>
+      <stop offset="100%" stop-color="#16624C"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#g)"/>
+  <rect x="17" y="39" width="30" height="2.5" rx="1.25" fill="#FFFFFF" fill-opacity="0.28"/>
+  <rect x="20.5" y="30" width="4.2" height="11.5" rx="2.1" fill="#FFFFFF" fill-opacity="0.92"/>
+  <rect x="29.9" y="24" width="4.2" height="17.5" rx="2.1" fill="#FFFFFF" fill-opacity="0.92"/>
+  <rect x="39.3" y="18" width="4.2" height="23.5" rx="2.1" fill="#FFFFFF"/>
+  <path d="M37.8 18.2h6.2v6.2" fill="none" stroke="#D9F3E8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="22.6" cy="26.8" r="1.7" fill="#D9F3E8"/>
+</svg>

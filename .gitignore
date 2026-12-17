@@ -1,0 +1,53 @@
+# secrets / env
+.env
+*.env
+!.env.example
+backend/.env
+
+# keys
+*.key
+*.key.pub
+*.pem
+*.ppk
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# node / frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# local artifacts
+*.rar
+*.zip
+*.dump
+*.log
+serverplus.rar
+
+# local dev database
+backend/instance/
+*.db
+*.sqlite3
+
+# docker local env
+.env.docker
+
+# personal docs (local only)
+Meu Financeiro.md
+
+# commandcode local
+.commandcode/
+
